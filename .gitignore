@@ -1,0 +1,13 @@
+# model checkpoint is too large for github (1.3GB)
+mae_checkpoint.pth
+
+# python
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+
+# temp files
+*.tmp
+audit_*.txt
+patch_*.py
+build_notebook.py

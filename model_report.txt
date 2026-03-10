@@ -1,0 +1,58 @@
+
+=======================================================
+     MAE TRAINING - COMPLETE RESULTS REPORT
+=======================================================
+
+MODEL ARCHITECTURE
+-------------------
+  Encoder (ViT-Base):
+    - Hidden Dim:    768
+    - Layers:        12
+    - Heads:         12
+    - Parameters:    85.8M
+
+  Decoder (ViT-Small):
+    - Hidden Dim:    384
+    - Layers:        12
+    - Heads:         6
+    - Parameters:    22.0M
+
+  Total Parameters:  107.8M
+
+  Image Size:  224x224
+  Patch Size:  16x16
+  Num Patches: 196
+  Mask Ratio:  75% (147 masked, 49 visible)
+
+TRAINING CONFIG
+-------------------
+  Optimizer:    AdamW (lr=1.5e-4, wd=0.05, betas=(0.9, 0.95))
+  Scheduler:    CosineAnnealingLR (T_max=50)
+  Batch Size:   64
+  Epochs:       50
+  Mixed Prec:   Yes (torch.cuda.amp)
+  Grad Clip:    max_norm=1.0
+  Multi-GPU:    Yes (DataParallel)
+  GPUs Used:    2
+
+TRAINING RESULTS
+-------------------
+  First Epoch Loss:  0.935291
+  Final Epoch Loss:  0.207796
+  Best Epoch Loss:   0.207796 (epoch 50)
+
+QUANTITATIVE EVALUATION
+-------------------
+  Samples Evaluated: 320
+  Average PSNR:      20.50 dB
+  Average SSIM:      0.5471
+
+SAVED FILES
+-------------------
+  - training_loss.png
+  - reconstruction_val_samples.png
+  - reconstruction_train_samples.png
+  - evaluation_results.json
+  - mae_checkpoint.pth
+  - model_report.txt
+=======================================================
